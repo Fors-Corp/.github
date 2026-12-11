@@ -16,7 +16,7 @@ and this repository adheres to [Semantic Versioning](https://semver.org/spec/v2.
 
 - This CHANGELOG.
 
-## [1.0.0] - 2026-10-02
+## [1.0.0] - 2026-10-03
 
 ### Added
 
